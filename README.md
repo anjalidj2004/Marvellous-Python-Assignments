@@ -1,2 +1,4 @@
 # Marvellous-Python-Assignments
-Python programming assignments and practice programs
+To practise Python programming concepts, improve problem-solving skills and maintain a record of my learning journey
+
+Author: Anjali Jadhav
